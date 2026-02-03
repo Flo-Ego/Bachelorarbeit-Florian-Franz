@@ -1,0 +1,1668 @@
+[
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.573503+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:18.072Z",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:57.199657+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:41.406Z",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "2b9ead84-aaec-4c6e-a2cb-5110e17643bf",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "ff85efc8-8746-4956-8177-653912189b37",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:37.879366+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:27:22.410Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "49d32ad0-fd14-4bce-b074-31e1f8712cdb",
+            "metadata": {
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:18:07.377878+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:28:49.953Z",
+      "orderId": "07f98b75-ab44-4dd3-8de8-33a8e2985902",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "SVR4H73901-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H73901-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "4d1758c7-bc43-430d-ae64-02767d2e628a",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "id": "ecc90388-2d49-4b51-a821-996f53016de2",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "4ea42e81-ae8e-4fcb-9688-91745f4fce61",
+            "metadata": {
+              "loadId": "045b26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H73901-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H73901",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H92774",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H92774"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:19:11.218348+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:29:55.759Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "46b18eb6-d78c-4853-84d3-a0f452b06223",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "id": "b7da110b-d80f-4381-974d-f776db0ac52d",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "5955e1d8-00d4-4523-8c3d-db2fe4683018",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H88474",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H88474"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:19:36.595812+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:30:20.308Z",
+      "orderId": "07f98b75-ab44-4dd3-8de8-33a8e2985902",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "SVR4H88474-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H88474-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "d125abbc-d928-4853-96c8-a450b3f32718",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "f7142d1b-c1ab-45e2-82af-b497e8d1885e",
+            "metadata": {
+              "loadId": "045b26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H88474-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H88474",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:20:15.698797+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:31:00.226Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 5,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "SVR4H73901-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H73901-1",
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "id": "88f964ee-2f9a-43bd-9dac-5862cf0a5040",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "1c9e03b4-1071-438e-b14f-6666728233a9",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H73901-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H73901",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H88474",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H88474"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:20:42.698566+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:31:27.138Z",
+      "orderId": "d719c41c-fd12-4dec-95ad-2f4f68df4525",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "SVR4H88474-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H88474-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "aade7599-5191-4a2d-9106-6e8e5a56961e",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "id": "d44b91cb-d509-410a-8267-22117c3cc91b",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "d0a7516e-9c30-4e45-b4fb-9b9c31cd33ff",
+            "metadata": {
+              "loadId": "045227aad87280",
+              "loadType": "RED",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H88474-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H88474",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H92774",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H92774"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:21:14.689291+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:31:58.787Z",
+      "orderId": "5b7b1a38-ab93-4a6f-87d7-bcc9d403974e",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "20f77437-9571-45c4-8cc8-d47326f34013",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "12a4050a-665f-48b9-8593-006efcde655e",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "b7e2ffd2-4969-485e-95eb-6a4dcdb04134",
+            "metadata": {
+              "loadType": "WHITE",
+              "loadPosition": "3"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:22:27.871785+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:33:12.367Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 7,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "SVR4H73901-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H73901-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "ddae21e9-9143-4995-ba68-5a5ce325c19e",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-4"
+          ],
+          "action": {
+            "id": "15f9fb90-407d-462f-bf72-75d4db2f847e",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "2-4",
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "id": "4402bb08-e999-4528-86bc-37854fe4811b",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "64875e7a-d0a6-4875-a3e4-be8ce5cbd7f3",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H73901-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H73901",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-4",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "id": "4-SVR3QL1089",
+          "length": 380,
+          "linkedNodes": [
+            "4",
+            "SVR3QL1089"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:22:57.894334+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:33:40.839Z",
+      "orderId": "d719c41c-fd12-4dec-95ad-2f4f68df4525",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "SVR3QL1089-4"
+          ]
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "SVR3QL1089-4",
+            "4-2"
+          ],
+          "action": {
+            "id": "595c694a-1aaa-4c9b-9ed8-8482fa183f0e",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "4-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "d5e511c5-7a6d-4090-9584-152f7809467d",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "fc46c569-cd6b-4708-af5c-588d905ddb8d",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "030b1593-b3e2-4f3f-a845-9e83cfb50dd5",
+            "metadata": {
+              "loadId": "045227aad87280",
+              "loadType": "RED",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR3QL1089-4",
+          "length": 380,
+          "linkedNodes": [
+            "SVR3QL1089",
+            "4"
+          ]
+        },
+        {
+          "id": "4-2",
+          "length": 360,
+          "linkedNodes": [
+            "4",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:23:34.491950+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:34:18.286Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 10,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "SVR4H73901-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H73901-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "9b6d325a-fae9-4a1a-9a39-d52e6670cccc",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-4"
+          ],
+          "action": {
+            "id": "f62b1227-40b9-4b67-9ab9-db1006df1ade",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "2-4",
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "id": "ceac25b9-79a3-47ca-b74b-2f7b2cf18e06",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "7c0cd888-faf0-458f-8761-07d10318d7eb",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H73901-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H73901",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-4",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "id": "4-SVR3QL1089",
+          "length": 380,
+          "linkedNodes": [
+            "4",
+            "SVR3QL1089"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:24:03.893935+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:34:48.393Z",
+      "orderId": "5b7b1a38-ab93-4a6f-87d7-bcc9d403974e",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "6ca289c3-be19-4c6a-942a-747e64291100",
+            "metadata": {
+              "loadId": "045b26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "3"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:24:17.145295+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:35:01.687Z",
+      "orderId": "165327ea-b0f9-47e3-a706-2da912941eac",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "SVR3QL1089-4"
+          ]
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "SVR3QL1089-4",
+            "4-2"
+          ],
+          "action": {
+            "id": "f32f58df-bf86-489f-a7f9-01a2c0b29bbb",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "4-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "13d5970c-1833-4d15-9727-778ba225930c",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "888eb499-688a-476a-a691-78d648d1e742",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "30a31faa-055c-4ea3-a241-ecc380bca36b",
+            "metadata": {
+              "loadType": "RED",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR3QL1089-4",
+          "length": 380,
+          "linkedNodes": [
+            "SVR3QL1089",
+            "4"
+          ]
+        },
+        {
+          "id": "4-2",
+          "length": 360,
+          "linkedNodes": [
+            "4",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:25:19.109811+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:36:03.660Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 12,
+      "nodes": [
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "SVR4H73901-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H73901-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "1f7aa775-e1d9-47d9-adc6-4be129a72735",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "id": "ace4f301-badb-4b34-a9e7-86a162e31cd4",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "5cf81993-2d23-446a-9b6e-4c783082e608",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H73901-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H73901",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H77011",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H77011"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:25:55.883449+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:36:39.438Z",
+      "orderId": "5b7b1a38-ab93-4a6f-87d7-bcc9d403974e",
+      "orderUpdateId": 5,
+      "nodes": [
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [
+            "SVR4H77011-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H77011-2",
+            "2-4"
+          ],
+          "action": {
+            "id": "89188377-8ad5-44c3-ab0a-27af2e7e854e",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "2-4",
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "id": "f425aa72-8f10-4df9-b8b0-f407964cfdb1",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "4-SVR3QL1089"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "96464d5b-8a04-4a5c-9b1d-1ee95602281d",
+            "metadata": {
+              "loadId": "045b26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H77011-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H77011",
+            "2"
+          ]
+        },
+        {
+          "id": "2-4",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "id": "4-SVR3QL1089",
+          "length": 380,
+          "linkedNodes": [
+            "4",
+            "SVR3QL1089"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:26:44.089841+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:37:28.635Z",
+      "orderId": "165327ea-b0f9-47e3-a706-2da912941eac",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR3QL1089",
+          "linkedEdges": [
+            "SVR3QL1089-4"
+          ]
+        },
+        {
+          "id": "4",
+          "linkedEdges": [
+            "SVR3QL1089-4",
+            "4-2"
+          ],
+          "action": {
+            "id": "e2e42b55-9cc4-437b-8fa6-c807f6f95028",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "4-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "fa8ea898-523a-4e1c-9100-587668411d7a",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "id": "c2c5888a-a9b1-41dd-b4ec-cae1cfeadf7b",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "1e848637-6e31-4d68-b112-51fd454925a7",
+            "metadata": {
+              "loadId": "045227aad87280",
+              "loadType": "RED",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR3QL1089-4",
+          "length": 380,
+          "linkedNodes": [
+            "SVR3QL1089",
+            "4"
+          ]
+        },
+        {
+          "id": "4-2",
+          "length": 360,
+          "linkedNodes": [
+            "4",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H88474",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H88474"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:27:14.024339+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:37:58.527Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 15,
+      "nodes": [
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "SVR4H88474-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H88474-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "6ace91c2-7008-4ab2-9464-9d82179daa65",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "id": "6f2af14f-4a58-46f3-8af9-9336d29e7977",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "96e90562-aa61-4cc7-b03d-2adb09398511",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H88474-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H88474",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H77011",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H77011"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:27:49.623945+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:38:34.120Z",
+      "orderId": "5b7b1a38-ab93-4a6f-87d7-bcc9d403974e",
+      "orderUpdateId": 7,
+      "nodes": [
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "0d20a26b-6fb6-43fc-9981-fa712d29ba47",
+            "metadata": {
+              "loadId": "045b26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:28:18.420022+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:39:02.924Z",
+      "orderId": "165327ea-b0f9-47e3-a706-2da912941eac",
+      "orderUpdateId": 5,
+      "nodes": [
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [
+            "SVR4H77011-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H77011-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "9e029f06-9294-455c-9243-8769317ef4c8",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "id": "66587d00-c676-415e-9d17-e2c570709d66",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "1-SVR4H88474"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "806c5f9b-ea81-4b27-b733-ebffc76bbea1",
+            "metadata": {
+              "loadId": "045227aad87280",
+              "loadType": "RED",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H77011-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H77011",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H88474",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H88474"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:28:44.021487+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:39:28.508Z",
+      "orderId": "e60bf16c-d15e-402c-bc3b-5a46f56e54b6",
+      "orderUpdateId": 17,
+      "nodes": [
+        {
+          "id": "SVR4H88474",
+          "linkedEdges": [
+            "SVR4H88474-1"
+          ]
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "SVR4H88474-1",
+            "1-2"
+          ],
+          "action": {
+            "id": "634c9292-bfce-4aee-852b-ae5a3cf49586",
+            "type": "TURN",
+            "metadata": {
+              "direction": "LEFT"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "1-2",
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "id": "06aa4dfb-d533-44a7-b886-70cdb405ee64",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "2-SVR4H92774"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "ea445d55-c18e-45c7-a5d2-c755493fc12b",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "2"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H88474-1",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H88474",
+            "1"
+          ]
+        },
+        {
+          "id": "1-2",
+          "length": 360,
+          "linkedNodes": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H92774",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H92774"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:29:24.848351+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:40:05.861Z",
+      "orderId": "165327ea-b0f9-47e3-a706-2da912941eac",
+      "orderUpdateId": 7,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "id": "74ab6ec6-a94c-421d-a5fe-e9b189632562",
+            "type": "TURN",
+            "metadata": {
+              "direction": "RIGHT"
+            }
+          }
+        },
+        {
+          "id": "SVR4H77011",
+          "linkedEdges": [
+            "2-SVR4H77011"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "77cc2881-f1e9-4bba-aabd-0056a6263ed0",
+            "metadata": {
+              "loadId": "045227aad87280",
+              "loadType": "RED",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-SVR4H77011",
+          "length": 380,
+          "linkedNodes": [
+            "2",
+            "SVR4H77011"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  }
+]

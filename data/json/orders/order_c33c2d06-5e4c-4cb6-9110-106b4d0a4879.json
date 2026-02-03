@@ -1,0 +1,111 @@
+[
+  {
+    "timestamp_abruf": "2026-01-27T09:38:21.647523+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T13:25:50.916Z",
+      "orderId": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+        "command": "INPUT_RGB",
+        "metadata": {}
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T09:38:21.647992+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "command": "INPUT_RGB",
+        "timestamp": "2026-01-21T10:40:12.283828Z",
+        "state": "WAITIING",
+        "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879"
+      },
+      "actionStates": [
+        {
+          "command": "INPUT_RGB",
+          "timestamp": "2026-01-21T10:40:12.283828Z",
+          "state": "WAITIING",
+          "metadata": {},
+          "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879"
+        }
+      ],
+      "orderUpdateId": 1,
+      "errors": [],
+      "serialNumber": "SVR4H92774",
+      "orderId": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+      "paused": false,
+      "timestamp": "2026-01-21T10:40:12.284134Z",
+      "headerId": 20,
+      "operatingMode": "AUTOMATIC",
+      "information": [],
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T09:38:21.649241+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "command": "INPUT_RGB",
+        "timestamp": "2026-01-21T10:40:12.295957Z",
+        "state": "RUNNING",
+        "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879"
+      },
+      "actionStates": [
+        {
+          "command": "INPUT_RGB",
+          "timestamp": "2026-01-21T10:40:12.295957Z",
+          "state": "RUNNING",
+          "metadata": {},
+          "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879"
+        }
+      ],
+      "orderUpdateId": 1,
+      "errors": [],
+      "serialNumber": "SVR4H92774",
+      "orderId": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+      "paused": false,
+      "timestamp": "2026-01-21T10:40:12.296367Z",
+      "headerId": 21,
+      "operatingMode": "AUTOMATIC",
+      "information": [],
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T09:38:35.463822+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "command": "INPUT_RGB",
+        "timestamp": "2026-01-21T10:40:27.453836Z",
+        "state": "FINISHED",
+        "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+        "result": null
+      },
+      "actionStates": [
+        {
+          "timestamp": "2026-01-21T10:40:27.453836Z",
+          "metadata": {},
+          "result": null,
+          "command": "INPUT_RGB",
+          "state": "FINISHED",
+          "id": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879"
+        }
+      ],
+      "orderUpdateId": 1,
+      "errors": [],
+      "serialNumber": "SVR4H92774",
+      "orderId": "c33c2d06-5e4c-4cb6-9110-106b4d0a4879",
+      "paused": false,
+      "timestamp": "2026-01-21T10:40:27.454151Z",
+      "headerId": 22,
+      "operatingMode": "AUTOMATIC",
+      "information": [],
+      "batteryState": {}
+    }
+  }
+]

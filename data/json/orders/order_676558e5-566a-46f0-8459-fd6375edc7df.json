@@ -1,0 +1,138 @@
+[
+  {
+    "timestamp_abruf": "2026-01-27T09:41:51.535990+00:00",
+    "topic": "ccu/order/completed",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "RED",
+        "timestamp": "2025-02-13T13:26:27.388Z",
+        "orderId": "676558e5-566a-46f0-8459-fd6375edc7df",
+        "productionSteps": [
+          {
+            "id": "564f8df1-ce71-430e-8dd8-beaf64112845",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T13:26:27.547Z",
+            "stoppedAt": "2025-02-13T13:27:00.501Z"
+          },
+          {
+            "id": "123af34b-f859-470e-b502-8aa8d03c3a6b",
+            "type": "MANUFACTURE",
+            "dependentActionId": "564f8df1-ce71-430e-8dd8-beaf64112845",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-13T13:27:00.506Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-13T13:27:15.483Z"
+          },
+          {
+            "id": "b029c3e3-973c-47da-8ea2-cda0203bb465",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "123af34b-f859-470e-b502-8aa8d03c3a6b",
+            "startedAt": "2025-02-13T13:27:15.852Z",
+            "stoppedAt": "2025-02-13T13:27:31.942Z"
+          },
+          {
+            "id": "cb94c866-f254-4e89-9cf0-77c7b6e90856",
+            "type": "MANUFACTURE",
+            "dependentActionId": "b029c3e3-973c-47da-8ea2-cda0203bb465",
+            "state": "FINISHED",
+            "command": "PICK",
+            "moduleType": "HBW",
+            "startedAt": "2025-02-13T13:27:31.944Z",
+            "serialNumber": "SVR4H73901",
+            "stoppedAt": "2025-02-13T13:27:49.415Z"
+          }
+        ],
+        "receivedAt": "2025-02-13T13:26:27.510Z",
+        "state": "FINISHED",
+        "workpieceId": "045b27aad87280",
+        "startedAt": "2025-02-13T13:26:27.510Z",
+        "stoppedAt": "2025-02-13T13:27:49.419Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T09:41:51.539629+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "command": "DROP",
+        "timestamp": "2026-01-21T10:41:35.745672Z",
+        "state": "FINISHED",
+        "id": "123af34b-f859-470e-b502-8aa8d03c3a6b"
+      },
+      "actionStates": [
+        {
+          "command": "DROP",
+          "timestamp": "2026-01-21T10:41:35.745672Z",
+          "state": "FINISHED",
+          "metadata": {
+            "workpiece": {
+              "state": "PROCESSED",
+              "type": "RED",
+              "history": [],
+              "workpieceId": "045b27aad87280"
+            }
+          },
+          "id": "123af34b-f859-470e-b502-8aa8d03c3a6b"
+        }
+      ],
+      "orderUpdateId": 1,
+      "errors": [],
+      "serialNumber": "SVR4H92774",
+      "orderId": "676558e5-566a-46f0-8459-fd6375edc7df",
+      "paused": false,
+      "timestamp": "2026-01-21T10:41:35.745987Z",
+      "headerId": 28,
+      "operatingMode": "AUTOMATIC",
+      "information": [],
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T09:41:51.543217+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "command": "DROP",
+        "timestamp": "2026-01-21T10:41:35.745672Z",
+        "state": "FINISHED",
+        "id": "123af34b-f859-470e-b502-8aa8d03c3a6b"
+      },
+      "actionStates": [
+        {
+          "command": "DROP",
+          "timestamp": "2026-01-21T10:41:35.745672Z",
+          "state": "FINISHED",
+          "metadata": {
+            "workpiece": {
+              "state": "PROCESSED",
+              "type": "RED",
+              "history": [],
+              "workpieceId": "045b27aad87280"
+            }
+          },
+          "id": "123af34b-f859-470e-b502-8aa8d03c3a6b"
+        }
+      ],
+      "orderUpdateId": 1,
+      "errors": [],
+      "serialNumber": "SVR4H92774",
+      "orderId": "676558e5-566a-46f0-8459-fd6375edc7df",
+      "paused": false,
+      "timestamp": "2026-01-21T10:41:35.745987Z",
+      "headerId": 28,
+      "operatingMode": "AUTOMATIC",
+      "information": [],
+      "batteryState": {}
+    }
+  }
+]

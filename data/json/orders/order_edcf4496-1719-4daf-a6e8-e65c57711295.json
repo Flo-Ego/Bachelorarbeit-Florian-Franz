@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp_abruf": "2026-01-27T11:05:24.884106+00:00",
+    "topic": "module/v1/ff/SVR3QL1089/state",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "loads": [],
+      "actionState": {
+        "id": "edcf4496-1719-4daf-a6e8-e65c57711295",
+        "state": "FINISHED",
+        "command": "factsheetRequest"
+      },
+      "serialNumber": "SVR3QL1089",
+      "timestamp": "2025-02-13T14:18:46.347Z",
+      "errors": [],
+      "orderUpdateId": "0",
+      "orderId": "edcf4496-1719-4daf-a6e8-e65c57711295",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  }
+]

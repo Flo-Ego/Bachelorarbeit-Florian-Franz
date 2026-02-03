@@ -1,0 +1,1549 @@
+[
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.449150+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "headerId": 95,
+      "loads": [
+        {
+          "type": "BLUE"
+        }
+      ],
+      "actionState": {
+        "timestamp": "2025-02-11T15:31:38.181269Z",
+        "command": "RGB_NFC",
+        "metadata": {
+          "type": "BLUE"
+        },
+        "result": "0450b67adb7281",
+        "id": "0",
+        "state": "FINISHED"
+      },
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.003Z",
+      "errors": [],
+      "orderUpdateId": 0,
+      "orderId": "0",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.485676+00:00",
+    "topic": "ccu/order/request",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:18.005Z",
+      "orderType": "STORAGE",
+      "type": "BLUE",
+      "workpieceId": "0450b67adb7281"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.485771+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.015Z",
+      "actions": [
+        {
+          "actionId": "fe403b1b-de03-43d1-8dd5-5b324dd7612b",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.485882+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.021Z",
+      "actions": [
+        {
+          "actionId": "81073389-8b5b-4182-a957-71a46d395792",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.486093+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.032Z",
+      "actions": [
+        {
+          "actionId": "de220a18-a84e-468e-9fa7-6fbaf04242a6",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.519904+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.079Z",
+      "actions": [
+        {
+          "actionId": "696ba045-0082-4081-945d-2b735a2de996",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.531293+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.086Z",
+      "actions": [
+        {
+          "actionId": "0f6eb3e7-ef0c-4fbd-a633-59040e25e8ca",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.573503+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:18.072Z",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.576329+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "BLUE",
+        "timestamp": "2025-02-12T20:26:18.005Z",
+        "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+        "productionSteps": [
+          {
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "type": "NAVIGATION",
+            "state": "IN_PROGRESS",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-12T20:26:18.096Z"
+          },
+          {
+            "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "type": "MANUFACTURE",
+            "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "state": "ENQUEUED",
+            "command": "DROP",
+            "moduleType": "DPS"
+          },
+          {
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569"
+          },
+          {
+            "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+            "type": "MANUFACTURE",
+            "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-12T20:26:18.049Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "0450b67adb7281",
+        "startedAt": "2025-02-12T20:26:18.051Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.576494+00:00",
+    "topic": "ccu/order/response",
+    "payload_fixed_v3": {
+      "orderType": "STORAGE",
+      "type": "BLUE",
+      "timestamp": "2025-02-12T20:26:18.005Z",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "productionSteps": [
+        {
+          "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+          "type": "NAVIGATION",
+          "state": "IN_PROGRESS",
+          "source": "START",
+          "target": "DPS",
+          "startedAt": "2025-02-12T20:26:18.096Z"
+        },
+        {
+          "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+          "type": "MANUFACTURE",
+          "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+          "state": "ENQUEUED",
+          "command": "DROP",
+          "moduleType": "DPS"
+        },
+        {
+          "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+          "type": "NAVIGATION",
+          "state": "ENQUEUED",
+          "source": "DPS",
+          "target": "HBW",
+          "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569"
+        },
+        {
+          "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+          "type": "MANUFACTURE",
+          "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+          "state": "ENQUEUED",
+          "command": "PICK",
+          "moduleType": "HBW"
+        }
+      ],
+      "receivedAt": "2025-02-12T20:26:18.049Z",
+      "state": "IN_PROGRESS",
+      "workpieceId": "0450b67adb7281",
+      "startedAt": "2025-02-12T20:26:18.051Z"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.634654+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.150Z",
+      "actions": [
+        {
+          "actionId": "c16fd0f7-d832-4056-aa4b-e10ed3019eb8",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.725199+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.242Z",
+      "actions": [
+        {
+          "actionId": "cefe506b-5aa1-45d0-b4f2-0a7e42266f0b",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:33.926873+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.440Z",
+      "actions": [
+        {
+          "actionId": "d23fa940-5863-4a7c-9a11-b80dc3794b78",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:34.235739+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:18.750Z",
+      "actions": [
+        {
+          "actionId": "babbe12d-9398-4cf2-9904-4df006ae30e1",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:36.329877+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:20.836Z",
+      "actions": [
+        {
+          "actionId": "74f72376-1844-473e-8fc6-5aa1105ed646",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:36.370338+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:20.887Z",
+      "actions": [
+        {
+          "actionId": "2d23640a-06f8-4bc7-a567-2a33147e51e9",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:36.374746+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:20.894Z",
+      "actions": [
+        {
+          "actionId": "90a713e3-3a3b-4e9f-af6a-2a8c63486000",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.578061+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:22.482Z",
+      "actions": [
+        {
+          "actionId": "bb2066df-e31e-49bc-83dd-9860a5dd4917",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.580268+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:22.492Z",
+      "actions": [
+        {
+          "actionId": "74cb482a-29c6-4de5-a734-072e24a2e285",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.580390+00:00",
+    "topic": "module/v1/ff/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:22.511Z",
+      "serialNumber": "SVR4H92774",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+        "command": "DROP",
+        "metadata": {
+          "workpiece": {
+            "workpieceId": "0450b67adb7281",
+            "type": "BLUE",
+            "history": [],
+            "state": "PROCESSED"
+          }
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.580650+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "BLUE",
+        "timestamp": "2025-02-12T20:26:18.005Z",
+        "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+        "productionSteps": [
+          {
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-12T20:26:18.096Z",
+            "stoppedAt": "2025-02-12T20:26:22.499Z"
+          },
+          {
+            "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "type": "MANUFACTURE",
+            "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "state": "IN_PROGRESS",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-12T20:26:22.513Z",
+            "serialNumber": "SVR4H92774"
+          },
+          {
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569"
+          },
+          {
+            "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+            "type": "MANUFACTURE",
+            "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-12T20:26:18.049Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "0450b67adb7281",
+        "startedAt": "2025-02-12T20:26:18.051Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.580740+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "headerId": 111,
+      "loads": [
+        {
+          "type": "BLUE"
+        }
+      ],
+      "actionState": {
+        "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+        "state": "RUNNING"
+      },
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:22.525Z",
+      "errors": [],
+      "orderUpdateId": 0,
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:40.580950+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:22.563Z",
+      "actions": [
+        {
+          "actionId": "0fb1d2e1-52af-4b46-95b3-74ca49037908",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:48.495976+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:33.009Z",
+      "actions": [
+        {
+          "actionId": "75fcc11c-bd49-45cd-b35e-be4c7de6696f",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:48.588043+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:33.103Z",
+      "actions": [
+        {
+          "actionId": "d762f0fa-a3dc-497b-a0e1-a336f20f28fc",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:48.731598+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:33.241Z",
+      "actions": [
+        {
+          "actionId": "720814be-797c-4267-a3c8-2b2c66f49485",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:48.923143+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:33.437Z",
+      "actions": [
+        {
+          "actionId": "5b35a5c2-5ab3-4cc4-84e4-650bed9cef06",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:49.061169+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:33.576Z",
+      "actions": [
+        {
+          "actionId": "818d117c-c5fd-469a-940c-9968c174b890",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:53.606150+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:38.126Z",
+      "actions": [
+        {
+          "actionId": "d4cb6bf6-bf72-448a-a18d-e9ae0b09896c",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:53.652506+00:00",
+    "topic": "fts/v1/ff/ylK4/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-12T20:26:38.177Z",
+      "actions": [
+        {
+          "actionId": "4c71c8fb-255e-4c54-af08-b733533c05e8",
+          "actionType": "clearLoadHandler",
+          "metadata": {
+            "loadDropped": false,
+            "loadType": "BLUE",
+            "loadId": "0450b67adb7281",
+            "loadPosition": "1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:53.656247+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "BLUE",
+        "timestamp": "2025-02-12T20:26:18.005Z",
+        "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+        "productionSteps": [
+          {
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-12T20:26:18.096Z",
+            "stoppedAt": "2025-02-12T20:26:22.499Z"
+          },
+          {
+            "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "type": "MANUFACTURE",
+            "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-12T20:26:22.513Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-12T20:26:38.179Z"
+          },
+          {
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569"
+          },
+          {
+            "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+            "type": "MANUFACTURE",
+            "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-12T20:26:18.049Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "0450b67adb7281",
+        "startedAt": "2025-02-12T20:26:18.051Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:56.778782+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:41.293Z",
+      "actions": [
+        {
+          "actionId": "d44e696f-d97e-4759-b5d9-3c247f25e940",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": true,
+            "red": false,
+            "yellow": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:57.145672+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:41.414Z",
+      "actions": [
+        {
+          "actionId": "848c5c5c-57ad-468b-9f79-0ff35c39e332",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:57.198187+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:41.428Z",
+      "actions": [
+        {
+          "actionId": "b5a39927-07fa-4df6-8dac-0a12359c1850",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:15:57.199657+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:41.406Z",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "2b9ead84-aaec-4c6e-a2cb-5110e17643bf",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "ff85efc8-8746-4956-8177-653912189b37",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "metadata": {
+              "loadId": "0450b67adb7281",
+              "loadType": "BLUE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.296147+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:43.860Z",
+      "actions": [
+        {
+          "actionId": "f1776587-de55-4695-a353-351edc24f291",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.296282+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:43.868Z",
+      "actions": [
+        {
+          "actionId": "b23c4914-7011-4bb0-8b28-ad481a8652d1",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.337849+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:44.841Z",
+      "actions": [
+        {
+          "actionId": "0e2d8ba7-d650-409e-8476-76e110b469fe",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.337960+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:44.848Z",
+      "actions": [
+        {
+          "actionId": "de13fc89-154a-4cc8-a1ce-4cd25ff8c008",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.338031+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:44.852Z",
+      "actions": [
+        {
+          "actionId": "07d426fc-35b1-48c5-9adf-35a8cd83592b",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.377559+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:46.553Z",
+      "actions": [
+        {
+          "actionId": "0136af12-abca-4705-93a9-071793a49692",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.377625+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:46.571Z",
+      "actions": [
+        {
+          "actionId": "e0fba2ac-ea0c-42c7-8631-b3ac71582b40",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.380761+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:46.637Z",
+      "actions": [
+        {
+          "actionId": "2b3ac411-6db6-4ce7-8be1-9a2457703165",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.448434+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:47.998Z",
+      "actions": [
+        {
+          "actionId": "d723ac56-7ec7-4b20-b56d-59249cd43889",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.448842+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:48.091Z",
+      "actions": [
+        {
+          "actionId": "bc05d2f7-a325-427e-a077-1beb09a1765c",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.450997+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:48.234Z",
+      "actions": [
+        {
+          "actionId": "3999b53f-33e6-4817-a743-76594f0928cb",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.462113+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:48.429Z",
+      "actions": [
+        {
+          "actionId": "da2337de-d139-4842-ab85-e2888bd0a59c",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.465209+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:48.528Z",
+      "actions": [
+        {
+          "actionId": "1f028f25-13a3-4c13-82c7-4cd8d505dabf",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.548732+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "headerId": 137,
+      "loads": [
+        {
+          "loadType": "UNKNOWN"
+        }
+      ],
+      "actionState": null,
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:49.399Z",
+      "errors": [
+        {}
+      ],
+      "orderUpdateId": 0,
+      "orderId": "0",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.548820+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:49.408Z",
+      "orderId": "840b0ede-e388-4433-bdef-4b316a41790f",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "840b0ede-e388-4433-bdef-4b316a41790f",
+        "command": "INPUT_RGB",
+        "metadata": {}
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:06.548894+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:49.414Z",
+      "actions": [
+        {
+          "actionId": "825761bf-6bc7-4e02-8c87-90f1e3be8401",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.427937+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:56.948Z",
+      "actions": [
+        {
+          "actionId": "eceded92-e0b8-4808-bdad-effc6947413e",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.624212+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:57.169Z",
+      "actions": [
+        {
+          "actionId": "01caea5a-60b3-4f2c-b165-3eea8e29a57c",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.637986+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:57.189Z",
+      "actions": [
+        {
+          "actionId": "7c7cd0db-ed91-469a-801d-a4e1a144a526",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.649447+00:00",
+    "topic": "module/v1/ff/SVR4H73901/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:26:57.208Z",
+      "serialNumber": "SVR4H73901",
+      "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+      "orderUpdateId": 3,
+      "action": {
+        "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+        "command": "PICK",
+        "metadata": {
+          "type": "BLUE",
+          "workpieceId": "0450b67adb7281"
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.694286+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "BLUE",
+        "timestamp": "2025-02-12T20:26:18.005Z",
+        "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+        "productionSteps": [
+          {
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-12T20:26:18.096Z",
+            "stoppedAt": "2025-02-12T20:26:22.499Z"
+          },
+          {
+            "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "type": "MANUFACTURE",
+            "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-12T20:26:22.513Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-12T20:26:38.179Z"
+          },
+          {
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "startedAt": "2025-02-12T20:26:41.443Z",
+            "stoppedAt": "2025-02-12T20:26:57.204Z"
+          },
+          {
+            "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+            "type": "MANUFACTURE",
+            "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "state": "IN_PROGRESS",
+            "command": "PICK",
+            "moduleType": "HBW",
+            "startedAt": "2025-02-12T20:26:57.210Z",
+            "serialNumber": "SVR4H73901"
+          }
+        ],
+        "receivedAt": "2025-02-12T20:26:18.049Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "0450b67adb7281",
+        "startedAt": "2025-02-12T20:26:18.051Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:12.833412+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:26:57.352Z",
+      "actions": [
+        {
+          "actionId": "8ce4636b-6cd2-49e4-8ce6-16e52dfdddad",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:18.731784+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:03.011Z",
+      "actions": [
+        {
+          "actionId": "000056b7-328f-43c5-8ddf-1f30d4cc89bd",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:18.734960+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:03.107Z",
+      "actions": [
+        {
+          "actionId": "508ae908-7840-403a-8eb4-427c4544eedc",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:18.735479+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:03.240Z",
+      "actions": [
+        {
+          "actionId": "632bbeed-aadc-4bf6-b9dd-99d1c20052c7",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:18.921374+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:03.430Z",
+      "actions": [
+        {
+          "actionId": "47e05d6a-8278-4a54-90b6-d8fe92347edb",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:19.766043+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:03.538Z",
+      "actions": [
+        {
+          "actionId": "f6ae1533-a263-438f-bded-cc87828f0c8e",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:25.188545+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "headerId": 149,
+      "loads": [
+        {
+          "type": "WHITE"
+        }
+      ],
+      "actionState": null,
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:09.747Z",
+      "errors": [
+        {}
+      ],
+      "orderUpdateId": 0,
+      "orderId": "0",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:25.244203+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-12T20:27:09.749Z",
+      "orderId": "0",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "0",
+        "command": "RGB_NFC",
+        "metadata": {
+          "type": "WHITE"
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:25.244317+00:00",
+    "topic": "module/v1/ff/SVR4H92774/instantAction",
+    "payload_fixed_v3": {
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-12T20:27:09.759Z",
+      "actions": [
+        {
+          "actionId": "305ea8da-9a00-41f4-be1f-b9670e164918",
+          "actionType": "setStatusLED",
+          "metadata": {
+            "green": false,
+            "red": false,
+            "yellow": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:16:30.363734+00:00",
+    "topic": "ccu/order/completed",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "BLUE",
+        "timestamp": "2025-02-12T20:26:18.005Z",
+        "orderId": "961d2f83-14bf-41e9-b24d-4837ee35b33b",
+        "productionSteps": [
+          {
+            "id": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-12T20:26:18.096Z",
+            "stoppedAt": "2025-02-12T20:26:22.499Z"
+          },
+          {
+            "id": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "type": "MANUFACTURE",
+            "dependentActionId": "0ebbbffc-2cd1-4ebc-92da-b0f70e185756",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-12T20:26:22.513Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-12T20:26:38.179Z"
+          },
+          {
+            "id": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "83c98f1d-e846-432c-abb2-a89c18bd7569",
+            "startedAt": "2025-02-12T20:26:41.443Z",
+            "stoppedAt": "2025-02-12T20:26:57.204Z"
+          },
+          {
+            "id": "0c081f87-a655-4a40-9f55-4b3c9ea009f2",
+            "type": "MANUFACTURE",
+            "dependentActionId": "74c36f81-aa73-4c0e-9bd6-3abfb01bfced",
+            "state": "FINISHED",
+            "command": "PICK",
+            "moduleType": "HBW",
+            "startedAt": "2025-02-12T20:26:57.210Z",
+            "serialNumber": "SVR4H73901",
+            "stoppedAt": "2025-02-12T20:27:14.909Z"
+          }
+        ],
+        "receivedAt": "2025-02-12T20:26:18.049Z",
+        "state": "FINISHED",
+        "workpieceId": "0450b67adb7281",
+        "startedAt": "2025-02-12T20:26:18.051Z",
+        "stoppedAt": "2025-02-12T20:27:14.918Z"
+      }
+    ]
+  }
+
+]

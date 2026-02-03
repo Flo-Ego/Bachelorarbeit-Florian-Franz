@@ -1,0 +1,1563 @@
+[
+  {
+    "timestamp_abruf": "2025-10-17T09:13:52.159298+00:00",
+    "topic": "fts/v1/ff/ylK4/factsheet",
+    "payload_fixed_v3": {
+      "manufacturer": "Fischertechnik",
+      "version": "1.1.0+git250d287",
+      "localizationParameters": {},
+      "protocolLimits": {},
+      "agvGeometry": {},
+      "physicalParameters": {},
+      "typeSpecification": {
+        "seriesName": "FTS-FF22+",
+        "navigationTypes": [
+          "PHYSICAL_LINE_GUIDED"
+        ],
+        "agvClass": "CARRIER"
+      },
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-11T17:14:14.697301Z",
+      "headerId": 1,
+      "loadSpecification": {
+        "loadPositions": [
+          "LEFT",
+          "MIDDLE",
+          "RIGHT"
+        ],
+        "loadSets": [
+          {
+            "loadType": "WHITE",
+            "setName": "WHITES"
+          },
+          {
+            "loadType": "RED",
+            "setName": "REDS"
+          },
+          {
+            "loadType": "BLUE",
+            "setName": "BLUES"
+          }
+        ]
+      },
+      "protocolFeatures": {
+        "agvActions": [
+          {
+            "actionScopes": "NODE",
+            "actionType": "DOCK"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:14:16.476841+00:00",
+    "topic": "module/v1/ff/SVR4H88474/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T20:18:49.237Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H88474",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+MILL+24V",
+        "moduleClass": "MILL"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "MILL",
+            "actionParameters": [
+              {
+                "parameterName": "duration",
+                "parameterType": "number",
+                "parameterDescription": "Set the duration of the milling operation"
+              },
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to process",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:14:16.477375+00:00",
+    "topic": "module/v1/ff/SVR3QL1089/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T20:18:49.333Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR3QL1089",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+DRILL+24V",
+        "moduleClass": "DRILL"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "DRILL",
+            "actionParameters": [
+              {
+                "parameterName": "duration",
+                "parameterType": "number",
+                "parameterDescription": "Set the duration of the drilling operation"
+              },
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to process",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:14:16.477996+00:00",
+    "topic": "module/v1/ff/SVR4H77011/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T20:18:49.480Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H77011",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+AIQS+24V",
+        "moduleClass": "AIQS"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "CHECK_QUALITY",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should checked",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:14:16.478700+00:00",
+    "topic": "module/v1/ff/SVR4H73901/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T20:18:49.694Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H73901",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+HBW+24V",
+        "moduleClass": "HBW"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to unload"
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to store"
+              }
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          }
+        ],
+        "moduleParameters": {
+          "clearModuleOnPick": true
+        }
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadPositions": [
+          "A1",
+          "B1",
+          "C1",
+          "A2",
+          "B2",
+          "C2",
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE",
+            "maxAmount": 3
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED",
+            "maxAmount": 3
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE",
+            "maxAmount": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:14:16.479134+00:00",
+    "topic": "module/v1/ff/SVR4H92774/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T20:18:49.876Z",
+      "version": "1.6.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H92774",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+DPS+24V",
+        "moduleClass": "DPS"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionScopes": [
+              "ORDER"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to input"
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionScopes": [
+              "ORDER"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "workpiece",
+                "parameterType": "OBJECT",
+                "parameterDescription": "The workpiece object with workpieceId, type, state and the history array"
+              }
+            ]
+          },
+          {
+            "actionType": "factsheetRequest",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "reset",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "announceOutput",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "orderId",
+                "parameterType": "string",
+                "parameterDescription": "The orderId that will deliver the workpiece to output"
+              }
+            ]
+          },
+          {
+            "actionType": "cancelStorageOrder",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setStatusLED",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "red",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              },
+              {
+                "parameterName": "yellow",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              },
+              {
+                "parameterName": "green",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              }
+            ]
+          }
+        ],
+        "moduleParameters": {
+          "clearModuleOnPick": true
+        }
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:18:55.661311+00:00",
+    "topic": "fts/v1/ff/ylK4/factsheet",
+    "payload_fixed_v3": {
+      "manufacturer": "Fischertechnik",
+      "version": "1.1.0+git250d287",
+      "localizationParameters": {},
+      "protocolLimits": {},
+      "agvGeometry": {},
+      "physicalParameters": {},
+      "typeSpecification": {
+        "seriesName": "FTS-FF22+",
+        "navigationTypes": [
+          "PHYSICAL_LINE_GUIDED"
+        ],
+        "agvClass": "CARRIER"
+      },
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-11T17:19:18.628655Z",
+      "headerId": 1,
+      "loadSpecification": {
+        "loadPositions": [
+          "LEFT",
+          "MIDDLE",
+          "RIGHT"
+        ],
+        "loadSets": [
+          {
+            "loadType": "WHITE",
+            "setName": "WHITES"
+          },
+          {
+            "loadType": "RED",
+            "setName": "REDS"
+          },
+          {
+            "loadType": "BLUE",
+            "setName": "BLUES"
+          }
+        ]
+      },
+      "protocolFeatures": {
+        "agvActions": [
+          {
+            "actionScopes": "NODE",
+            "actionType": "DOCK"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T09:26:34.131817+00:00",
+    "topic": "fts/v1/ff/ylK4/factsheet",
+    "payload_fixed_v3": {
+      "manufacturer": "Fischertechnik",
+      "version": "1.1.0+git250d287",
+      "localizationParameters": {},
+      "protocolLimits": {},
+      "agvGeometry": {},
+      "physicalParameters": {},
+      "typeSpecification": {
+        "seriesName": "FTS-FF22+",
+        "navigationTypes": [
+          "PHYSICAL_LINE_GUIDED"
+        ],
+        "agvClass": "CARRIER"
+      },
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-11T17:26:57.092851Z",
+      "headerId": 1,
+      "loadSpecification": {
+        "loadPositions": [
+          "LEFT",
+          "MIDDLE",
+          "RIGHT"
+        ],
+        "loadSets": [
+          {
+            "loadType": "WHITE",
+            "setName": "WHITES"
+          },
+          {
+            "loadType": "RED",
+            "setName": "REDS"
+          },
+          {
+            "loadType": "BLUE",
+            "setName": "BLUES"
+          }
+        ]
+      },
+      "protocolFeatures": {
+        "agvActions": [
+          {
+            "actionScopes": "NODE",
+            "actionType": "DOCK"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-17T10:15:38.311091+00:00",
+    "topic": "fts/v1/ff/ylK4/factsheet",
+    "payload_fixed_v3": {
+      "manufacturer": "Fischertechnik",
+      "version": "1.1.0+git250d287",
+      "localizationParameters": {},
+      "protocolLimits": {},
+      "agvGeometry": {},
+      "physicalParameters": {},
+      "typeSpecification": {
+        "seriesName": "FTS-FF22+",
+        "navigationTypes": [
+          "PHYSICAL_LINE_GUIDED"
+        ],
+        "agvClass": "CARRIER"
+      },
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-11T18:12:41.896360Z",
+      "headerId": 1,
+      "loadSpecification": {
+        "loadPositions": [
+          "LEFT",
+          "MIDDLE",
+          "RIGHT"
+        ],
+        "loadSets": [
+          {
+            "loadType": "WHITE",
+            "setName": "WHITES"
+          },
+          {
+            "loadType": "RED",
+            "setName": "REDS"
+          },
+          {
+            "loadType": "BLUE",
+            "setName": "BLUES"
+          }
+        ]
+      },
+      "protocolFeatures": {
+        "agvActions": [
+          {
+            "actionScopes": "NODE",
+            "actionType": "DOCK"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.713835+00:00",
+    "topic": "module/v1/ff/SVR4H88474/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T21:18:27.825Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H88474",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+MILL+24V",
+        "moduleClass": "MILL"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "MILL",
+            "actionParameters": [
+              {
+                "parameterName": "duration",
+                "parameterType": "number",
+                "parameterDescription": "Set the duration of the milling operation"
+              },
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to process",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.714264+00:00",
+    "topic": "module/v1/ff/SVR3QL1089/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T21:18:27.924Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR3QL1089",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+DRILL+24V",
+        "moduleClass": "DRILL"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "DRILL",
+            "actionParameters": [
+              {
+                "parameterName": "duration",
+                "parameterType": "number",
+                "parameterDescription": "Set the duration of the drilling operation"
+              },
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to process",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.715748+00:00",
+    "topic": "module/v1/ff/SVR4H77011/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T21:18:28.130Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H77011",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+AIQS+24V",
+        "moduleClass": "AIQS"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece to pick up and process"
+              }
+            ]
+          },
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should be put on the FTS",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "CHECK_QUALITY",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "Type of workpiece that should checked",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          }
+        ]
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.716540+00:00",
+    "topic": "module/v1/ff/SVR4H73901/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T21:18:50.271Z",
+      "version": "1.3.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H73901",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+HBW+24V",
+        "moduleClass": "HBW"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to unload"
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to store"
+              }
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          }
+        ],
+        "moduleParameters": {
+          "clearModuleOnPick": true
+        }
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadPositions": [
+          "A1",
+          "B1",
+          "C1",
+          "A2",
+          "B2",
+          "C2",
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE",
+            "maxAmount": 3
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED",
+            "maxAmount": 3
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE",
+            "maxAmount": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.717576+00:00",
+    "topic": "module/v1/ff/SVR4H92774/factsheet",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "timestamp": "2025-02-12T21:18:50.488Z",
+      "version": "1.6.0",
+      "manufacturer": "Fischertechnik",
+      "serialNumber": "SVR4H92774",
+      "typeSpecification": {
+        "seriesName": "MOD-FF22+DPS+24V",
+        "moduleClass": "DPS"
+      },
+      "physicalParameters": {},
+      "protocolLimits": {},
+      "protocolFeatures": {
+        "moduleActions": [
+          {
+            "actionType": "DROP",
+            "actionScopes": [
+              "ORDER"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "type",
+                "parameterType": "string",
+                "parameterDescription": "The load type to input"
+              }
+            ]
+          },
+          {
+            "actionType": "PICK",
+            "actionScopes": [
+              "ORDER"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "workpiece",
+                "parameterType": "OBJECT",
+                "parameterDescription": "The workpiece object with workpieceId, type, state and the history array"
+              }
+            ]
+          },
+          {
+            "actionType": "factsheetRequest",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "reset",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "startCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "stopCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue"
+              }
+            ]
+          },
+          {
+            "actionType": "storeCalibrationValues",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "references",
+                "parameterType": "array",
+                "parameterDescription": "Array of ReferenceValues objects with referenceKey and referenceValue",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "selectCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to select"
+              }
+            ]
+          },
+          {
+            "actionType": "testCalibrationPosition",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "position",
+                "parameterType": "string",
+                "parameterDescription": "Position to test"
+              }
+            ]
+          },
+          {
+            "actionType": "resetCalibration",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "factory",
+                "parameterType": "boolean",
+                "parameterDescription": "Reset to factory defaults",
+                "isOptional": true
+              }
+            ]
+          },
+          {
+            "actionType": "announceOutput",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "orderId",
+                "parameterType": "string",
+                "parameterDescription": "The orderId that will deliver the workpiece to output"
+              }
+            ]
+          },
+          {
+            "actionType": "cancelStorageOrder",
+            "actionScopes": [
+              "INSTANT"
+            ]
+          },
+          {
+            "actionType": "setStatusLED",
+            "actionScopes": [
+              "INSTANT"
+            ],
+            "actionParameters": [
+              {
+                "parameterName": "red",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              },
+              {
+                "parameterName": "yellow",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              },
+              {
+                "parameterName": "green",
+                "parameterType": "boolean",
+                "parameterDescription": "Traffic light LED"
+              }
+            ]
+          }
+        ],
+        "moduleParameters": {
+          "clearModuleOnPick": true
+        }
+      },
+      "localizationParameters": {},
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2025-10-24T08:02:11.718188+00:00",
+    "topic": "fts/v1/ff/ylK4/factsheet",
+    "payload_fixed_v3": {
+      "protocolLimits": {},
+      "localizationParameters": {},
+      "manufacturer": "Fischertechnik",
+      "version": "1.1.0+git250d287",
+      "typeSpecification": {
+        "seriesName": "FTS-FF22+",
+        "agvClass": "CARRIER",
+        "navigationTypes": [
+          "PHYSICAL_LINE_GUIDED"
+        ]
+      },
+      "headerId": 1,
+      "serialNumber": "ylK4",
+      "timestamp": "2025-02-11T16:05:04.198204Z",
+      "protocolFeatures": {
+        "agvActions": [
+          {
+            "actionScopes": "NODE",
+            "actionType": "DOCK"
+          }
+        ]
+      },
+      "loadSpecification": {
+        "loadSets": [
+          {
+            "setName": "WHITES",
+            "loadType": "WHITE"
+          },
+          {
+            "setName": "REDS",
+            "loadType": "RED"
+          },
+          {
+            "setName": "BLUES",
+            "loadType": "BLUE"
+          }
+        ],
+        "loadPositions": [
+          "LEFT",
+          "MIDDLE",
+          "RIGHT"
+        ]
+      },
+      "physicalParameters": {},
+      "agvGeometry": {}
+    }
+  }
+]

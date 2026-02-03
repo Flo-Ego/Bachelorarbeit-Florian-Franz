@@ -1,0 +1,1871 @@
+[
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.391609+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T14:19:16.878Z",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 0,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [],
+          "action": {
+            "type": "DOCK",
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "metadata": {
+              "loadId": "047f26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.391818+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "WHITE",
+        "timestamp": "2025-02-13T14:19:16.766Z",
+        "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+        "productionSteps": [
+          {
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "type": "NAVIGATION",
+            "state": "IN_PROGRESS",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T14:19:16.900Z"
+          },
+          {
+            "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "type": "MANUFACTURE",
+            "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "state": "ENQUEUED",
+            "command": "DROP",
+            "moduleType": "DPS"
+          },
+          {
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9"
+          },
+          {
+            "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+            "type": "MANUFACTURE",
+            "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-13T14:19:16.870Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "047f26aad87280",
+        "startedAt": "2025-02-13T14:19:16.870Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.392844+00:00",
+    "topic": "ccu/order/response",
+    "payload_fixed_v3": {
+      "orderType": "STORAGE",
+      "type": "WHITE",
+      "timestamp": "2025-02-13T14:19:16.766Z",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "productionSteps": [
+        {
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+          "type": "NAVIGATION",
+          "state": "IN_PROGRESS",
+          "source": "START",
+          "target": "DPS",
+          "startedAt": "2025-02-13T14:19:16.900Z"
+        },
+        {
+          "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+          "type": "MANUFACTURE",
+          "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+          "state": "ENQUEUED",
+          "command": "DROP",
+          "moduleType": "DPS"
+        },
+        {
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+          "type": "NAVIGATION",
+          "state": "ENQUEUED",
+          "source": "DPS",
+          "target": "HBW",
+          "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9"
+        },
+        {
+          "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+          "type": "MANUFACTURE",
+          "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+          "state": "ENQUEUED",
+          "command": "PICK",
+          "moduleType": "HBW"
+        }
+      ],
+      "receivedAt": "2025-02-13T14:19:16.870Z",
+      "state": "IN_PROGRESS",
+      "workpieceId": "047f26aad87280",
+      "startedAt": "2025-02-13T14:19:16.870Z"
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.394785+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:31:55.403951Z",
+      "serialNumber": "ylK4",
+      "headerId": 9,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": false,
+      "actionState": {
+        "state": "WAITING",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:55.406183Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:55.405796Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.395053+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:31:55.443054Z",
+      "serialNumber": "ylK4",
+      "headerId": 10,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": true,
+      "actionState": {
+        "state": "INITIALIZING",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:55.442690Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "INITIALIZING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:55.442690Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:46.395123+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:31:55.447238Z",
+      "serialNumber": "ylK4",
+      "headerId": 11,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": true,
+      "actionState": {
+        "state": "RUNNING",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:55.446888Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "RUNNING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:55.446888Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:47.952120+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:31:56.822336Z",
+      "serialNumber": "ylK4",
+      "headerId": 12,
+      "waitingForLoadHandling": true,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:56.821989Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:56.821989Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:47.965455+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:31:56.826020Z",
+      "serialNumber": "ylK4",
+      "headerId": 13,
+      "waitingForLoadHandling": true,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": false,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:56.821989Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:56.821989Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:47.972067+00:00",
+    "topic": "module/v1/ff/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T14:19:18.666Z",
+      "serialNumber": "SVR4H92774",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "command": "DROP",
+        "metadata": {
+          "workpiece": {
+            "workpieceId": "047f26aad87280",
+            "type": "WHITE",
+            "history": [],
+            "state": "PROCESSED"
+          }
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:48.258117+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "headerId": 268,
+      "loads": [
+        {
+          "type": "WHITE"
+        }
+      ],
+      "actionState": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "state": "RUNNING"
+      },
+      "serialNumber": "SVR4H92774",
+      "timestamp": "2025-02-13T14:19:18.686Z",
+      "errors": [],
+      "orderUpdateId": 0,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:48.258242+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T14:19:18.666Z",
+      "serialNumber": "SVR4H92774",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "action": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "command": "DROP",
+        "metadata": {
+          "workpiece": {
+            "workpieceId": "047f26aad87280",
+            "type": "WHITE",
+            "history": [],
+            "state": "PROCESSED"
+          }
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:48.258309+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "WHITE",
+        "timestamp": "2025-02-13T14:19:16.766Z",
+        "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+        "productionSteps": [
+          {
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T14:19:16.900Z",
+            "stoppedAt": "2025-02-13T14:19:18.663Z"
+          },
+          {
+            "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "type": "MANUFACTURE",
+            "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "state": "IN_PROGRESS",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-13T14:19:18.666Z",
+            "serialNumber": "SVR4H92774"
+          },
+          {
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9"
+          },
+          {
+            "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+            "type": "MANUFACTURE",
+            "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-13T14:19:16.870Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "047f26aad87280",
+        "startedAt": "2025-02-13T14:19:16.870Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:48.262730+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "timestamp": "2026-01-21T11:33:39.939505Z",
+        "command": "DROP",
+        "state": "WAITIING"
+      },
+      "information": [],
+      "paused": false,
+      "errors": [],
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "operatingMode": "AUTOMATIC",
+      "headerId": 8,
+      "timestamp": "2026-01-21T11:33:39.939819Z",
+      "actionStates": [
+        {
+          "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+          "timestamp": "2026-01-21T11:33:39.939505Z",
+          "metadata": {
+            "workpiece": {
+              "workpieceId": "047f26aad87280",
+              "type": "WHITE",
+              "history": [],
+              "state": "PROCESSED"
+            }
+          },
+          "command": "DROP",
+          "state": "WAITIING"
+        }
+      ],
+      "serialNumber": "SVR4H92774",
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:31:48.377912+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "timestamp": "2026-01-21T11:33:40.292949Z",
+        "command": "DROP",
+        "state": "RUNNING"
+      },
+      "information": [],
+      "paused": false,
+      "errors": [],
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "operatingMode": "AUTOMATIC",
+      "headerId": 9,
+      "timestamp": "2026-01-21T11:33:40.293255Z",
+      "actionStates": [
+        {
+          "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+          "timestamp": "2026-01-21T11:33:40.292949Z",
+          "metadata": {
+            "workpiece": {
+              "workpieceId": "047f26aad87280",
+              "type": "WHITE",
+              "history": [],
+              "state": "PROCESSED"
+            }
+          },
+          "command": "DROP",
+          "state": "RUNNING"
+        }
+      ],
+      "serialNumber": "SVR4H92774",
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:02.342170+00:00",
+    "topic": "module/v1/ff/NodeRed/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "timestamp": "2026-01-21T11:33:54.222399Z",
+        "command": "DROP",
+        "state": "FINISHED"
+      },
+      "information": [],
+      "paused": false,
+      "errors": [],
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "operatingMode": "AUTOMATIC",
+      "headerId": 10,
+      "timestamp": "2026-01-21T11:33:54.222714Z",
+      "actionStates": [
+        {
+          "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+          "timestamp": "2026-01-21T11:33:54.222399Z",
+          "metadata": {
+            "workpiece": {
+              "workpieceId": "047f26aad87280",
+              "type": "WHITE",
+              "history": [],
+              "state": "PROCESSED"
+            }
+          },
+          "command": "DROP",
+          "state": "FINISHED"
+        }
+      ],
+      "serialNumber": "SVR4H92774",
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:03.342463+00:00",
+    "topic": "module/v1/ff/SVR4H92774/state",
+    "payload_fixed_v3": {
+      "actionState": {
+        "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+        "timestamp": "2026-01-21T11:33:54.222399Z",
+        "command": "DROP",
+        "state": "FINISHED"
+      },
+      "information": [],
+      "paused": false,
+      "errors": [],
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 1,
+      "operatingMode": "AUTOMATIC",
+      "headerId": 10,
+      "timestamp": "2026-01-21T11:33:54.222714Z",
+      "actionStates": [
+        {
+          "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+          "timestamp": "2026-01-21T11:33:54.222399Z",
+          "metadata": {
+            "workpiece": {
+              "workpieceId": "047f26aad87280",
+              "type": "WHITE",
+              "history": [],
+              "state": "PROCESSED"
+            }
+          },
+          "command": "DROP",
+          "state": "FINISHED"
+        }
+      ],
+      "serialNumber": "SVR4H92774",
+      "batteryState": {}
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:04.038231+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "WHITE",
+        "timestamp": "2025-02-13T14:19:16.766Z",
+        "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+        "productionSteps": [
+          {
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T14:19:16.900Z",
+            "stoppedAt": "2025-02-13T14:19:18.663Z"
+          },
+          {
+            "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "type": "MANUFACTURE",
+            "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-13T14:19:18.666Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-13T14:19:34.091Z"
+          },
+          {
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "type": "NAVIGATION",
+            "state": "ENQUEUED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9"
+          },
+          {
+            "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+            "type": "MANUFACTURE",
+            "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "state": "ENQUEUED",
+            "command": "PICK",
+            "moduleType": "HBW"
+          }
+        ],
+        "receivedAt": "2025-02-13T14:19:16.870Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "047f26aad87280",
+        "startedAt": "2025-02-13T14:19:16.870Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:04.041321+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:32:12.618270Z",
+      "serialNumber": "ylK4",
+      "headerId": 14,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 0,
+      "driving": false,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:31:56.821989Z",
+        "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:31:56.821989Z",
+          "id": "8ef876d6-8a02-42ad-91c4-705da607075a"
+        },
+        {
+          "state": "FINISHED",
+          "command": "clearLoadHandler",
+          "timestamp": "2026-01-27T10:32:12.617933Z",
+          "id": "877099f8-7ff3-4823-9c9e-a9de64e1b09e"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:04.044872+00:00",
+    "topic": "fts/v1/ff/ylK4/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T14:19:34.251Z",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 2,
+      "nodes": [
+        {
+          "id": "SVR4H92774",
+          "linkedEdges": [
+            "SVR4H92774-2"
+          ]
+        },
+        {
+          "id": "2",
+          "linkedEdges": [
+            "SVR4H92774-2",
+            "2-1"
+          ],
+          "action": {
+            "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "1",
+          "linkedEdges": [
+            "2-1",
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "id": "2213cc45-151a-4707-ae81-80401b16bdc1",
+            "type": "PASS"
+          }
+        },
+        {
+          "id": "SVR4H73901",
+          "linkedEdges": [
+            "1-SVR4H73901"
+          ],
+          "action": {
+            "type": "DOCK",
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "metadata": {
+              "loadId": "047f26aad87280",
+              "loadType": "WHITE",
+              "loadPosition": "1"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "SVR4H92774-2",
+          "length": 380,
+          "linkedNodes": [
+            "SVR4H92774",
+            "2"
+          ]
+        },
+        {
+          "id": "2-1",
+          "length": 360,
+          "linkedNodes": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "id": "1-SVR4H73901",
+          "length": 380,
+          "linkedNodes": [
+            "1",
+            "SVR4H73901"
+          ]
+        }
+      ],
+      "serialNumber": "ylK4"
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:04.044999+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:32:12.789865Z",
+      "serialNumber": "ylK4",
+      "headerId": 15,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": false,
+      "actionState": {
+        "state": "WAITING",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:12.791509Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:12.790216Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:12.790413Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:12.791170Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:04.045190+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H92774",
+      "timestamp": "2026-01-27T10:32:12.798403Z",
+      "serialNumber": "ylK4",
+      "headerId": 16,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "WAITING",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:12.799273Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:12.798737Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:12.798918Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:12.799055Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:06.114924+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "2",
+      "timestamp": "2026-01-27T10:32:15.201525Z",
+      "serialNumber": "ylK4",
+      "headerId": 17,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "WAITING",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:15.202509Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.201935Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.202138Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:15.202288Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:07.421007+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "2",
+      "timestamp": "2026-01-27T10:32:15.257403Z",
+      "serialNumber": "ylK4",
+      "headerId": 18,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:15.257024Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257861Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:15.258020Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:07.423441+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "2",
+      "timestamp": "2026-01-27T10:32:15.313528Z",
+      "serialNumber": "ylK4",
+      "headerId": 19,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:15.257024Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.313981Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:15.314114Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:08.445865+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "1",
+      "timestamp": "2026-01-27T10:32:17.587679Z",
+      "serialNumber": "ylK4",
+      "headerId": 20,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:15.257024Z",
+        "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "WAITING",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.588164Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:17.588295Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:08.554671+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "1",
+      "timestamp": "2026-01-27T10:32:17.644460Z",
+      "serialNumber": "ylK4",
+      "headerId": 21,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "PASS",
+        "timestamp": "2026-01-27T10:32:17.644104Z",
+        "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "WAITING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:17.645076Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:08.556737+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "1",
+      "timestamp": "2026-01-27T10:32:17.701779Z",
+      "serialNumber": "ylK4",
+      "headerId": 22,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "INITIALIZING",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:32:17.701406Z",
+        "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "INITIALIZING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:17.701406Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:12.284629+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "1",
+      "timestamp": "2026-01-27T10:32:19.546340Z",
+      "serialNumber": "ylK4",
+      "headerId": 23,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "RUNNING",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:32:19.545986Z",
+        "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "RUNNING",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:19.545986Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:14.488601+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H73901",
+      "timestamp": "2026-01-27T10:32:23.669173Z",
+      "serialNumber": "ylK4",
+      "headerId": 24,
+      "waitingForLoadHandling": true,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": true,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:32:23.668801Z",
+        "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:23.668801Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:14.523339+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H73901",
+      "timestamp": "2026-01-27T10:32:23.678724Z",
+      "serialNumber": "ylK4",
+      "headerId": 25,
+      "waitingForLoadHandling": true,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": false,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:32:23.668801Z",
+        "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": "047f26aad87280",
+          "loadType": "WHITE"
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:23.668801Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 8.8,
+        "percentage": 76,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:14.555536+00:00",
+    "topic": "module/v1/ff/SVR4H73901/order",
+    "payload_fixed_v3": {
+      "timestamp": "2025-02-13T14:19:45.246Z",
+      "serialNumber": "SVR4H73901",
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "orderUpdateId": 3,
+      "action": {
+        "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+        "command": "PICK",
+        "metadata": {
+          "type": "WHITE",
+          "workpieceId": "047f26aad87280"
+        }
+      }
+    }
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:14.633424+00:00",
+    "topic": "ccu/order/active",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "WHITE",
+        "timestamp": "2025-02-13T14:19:16.766Z",
+        "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+        "productionSteps": [
+          {
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T14:19:16.900Z",
+            "stoppedAt": "2025-02-13T14:19:18.663Z"
+          },
+          {
+            "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "type": "MANUFACTURE",
+            "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-13T14:19:18.666Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-13T14:19:34.091Z"
+          },
+          {
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "startedAt": "2025-02-13T14:19:34.281Z",
+            "stoppedAt": "2025-02-13T14:19:45.243Z"
+          },
+          {
+            "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+            "type": "MANUFACTURE",
+            "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "state": "IN_PROGRESS",
+            "command": "PICK",
+            "moduleType": "HBW",
+            "startedAt": "2025-02-13T14:19:45.248Z",
+            "serialNumber": "SVR4H73901"
+          }
+        ],
+        "receivedAt": "2025-02-13T14:19:16.870Z",
+        "state": "IN_PROGRESS",
+        "workpieceId": "047f26aad87280",
+        "startedAt": "2025-02-13T14:19:16.870Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:35.728131+00:00",
+    "topic": "ccu/order/completed",
+    "payload_fixed_v3": [
+      {
+        "orderType": "STORAGE",
+        "type": "WHITE",
+        "timestamp": "2025-02-13T14:19:16.766Z",
+        "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+        "productionSteps": [
+          {
+            "id": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "START",
+            "target": "DPS",
+            "startedAt": "2025-02-13T14:19:16.900Z",
+            "stoppedAt": "2025-02-13T14:19:18.663Z"
+          },
+          {
+            "id": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "type": "MANUFACTURE",
+            "dependentActionId": "8ef876d6-8a02-42ad-91c4-705da607075a",
+            "state": "FINISHED",
+            "command": "DROP",
+            "moduleType": "DPS",
+            "startedAt": "2025-02-13T14:19:18.666Z",
+            "serialNumber": "SVR4H92774",
+            "stoppedAt": "2025-02-13T14:19:34.091Z"
+          },
+          {
+            "id": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "type": "NAVIGATION",
+            "state": "FINISHED",
+            "source": "DPS",
+            "target": "HBW",
+            "dependentActionId": "645505e6-4b0e-4ee2-9526-f3c62ffa70c9",
+            "startedAt": "2025-02-13T14:19:34.281Z",
+            "stoppedAt": "2025-02-13T14:19:45.243Z"
+          },
+          {
+            "id": "27f75cae-26cd-4ecc-b254-cb42b1163f8d",
+            "type": "MANUFACTURE",
+            "dependentActionId": "67630991-0da2-47b7-bd3e-1ace21ad628d",
+            "state": "FINISHED",
+            "command": "PICK",
+            "moduleType": "HBW",
+            "startedAt": "2025-02-13T14:19:45.248Z",
+            "serialNumber": "SVR4H73901",
+            "stoppedAt": "2025-02-13T14:20:02.627Z"
+          }
+        ],
+        "receivedAt": "2025-02-13T14:19:16.870Z",
+        "state": "FINISHED",
+        "workpieceId": "047f26aad87280",
+        "startedAt": "2025-02-13T14:19:16.870Z",
+        "stoppedAt": "2025-02-13T14:20:02.630Z"
+      }
+    ]
+  },
+  {
+    "timestamp_abruf": "2026-01-27T10:32:35.728742+00:00",
+    "topic": "fts/v1/ff/ylK4/state",
+    "payload_fixed_v3": {
+      "lastNodeId": "SVR4H73901",
+      "timestamp": "2026-01-27T10:32:41.136189Z",
+      "serialNumber": "ylK4",
+      "headerId": 26,
+      "waitingForLoadHandling": false,
+      "edgeStates": [],
+      "orderUpdateId": 2,
+      "driving": false,
+      "actionState": {
+        "state": "FINISHED",
+        "command": "DOCK",
+        "timestamp": "2026-01-27T10:32:23.668801Z",
+        "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+      },
+      "load": [
+        {
+          "loadPosition": "1",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "3",
+          "loadId": null,
+          "loadType": null
+        },
+        {
+          "loadPosition": "2",
+          "loadId": null,
+          "loadType": null
+        }
+      ],
+      "lastCode": null,
+      "lastNodeSequenceId": 0,
+      "errors": [],
+      "paused": false,
+      "orderId": "2383231e-b58e-455a-bad3-153841cafeb7",
+      "actionStates": [
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:15.257024Z",
+          "id": "72c0fd1f-dd5d-454d-bc9d-b8cd3f4db799"
+        },
+        {
+          "state": "FINISHED",
+          "command": "PASS",
+          "timestamp": "2026-01-27T10:32:17.644104Z",
+          "id": "2213cc45-151a-4707-ae81-80401b16bdc1"
+        },
+        {
+          "state": "FINISHED",
+          "command": "DOCK",
+          "timestamp": "2026-01-27T10:32:23.668801Z",
+          "id": "67630991-0da2-47b7-bd3e-1ace21ad628d"
+        },
+        {
+          "state": "FINISHED",
+          "command": "clearLoadHandler",
+          "timestamp": "2026-01-27T10:32:41.135816Z",
+          "id": "753f9f2b-7e89-4638-ba30-bb5b6cfc554f"
+        }
+      ],
+      "nodeStates": [],
+      "batteryState": {
+        "currentVoltage": 9.1,
+        "percentage": 100,
+        "maxVolt": 9.1,
+        "charging": false,
+        "minVolt": 7.84
+      }
+    }
+  }
+]

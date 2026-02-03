@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp_abruf": "2026-01-27T11:05:24.883815+00:00",
+    "topic": "module/v1/ff/SVR4H88474/state",
+    "payload_fixed_v3": {
+      "headerId": 1,
+      "loads": [],
+      "actionState": {
+        "id": "24c7d5a9-b17b-4f21-8aba-abe6aca96a17",
+        "state": "FINISHED",
+        "command": "factsheetRequest"
+      },
+      "serialNumber": "SVR4H88474",
+      "timestamp": "2025-02-13T14:18:46.240Z",
+      "errors": [],
+      "orderUpdateId": "0",
+      "orderId": "24c7d5a9-b17b-4f21-8aba-abe6aca96a17",
+      "paused": false,
+      "metadata": {
+        "opcuaState": "connected"
+      }
+    }
+  }
+]
