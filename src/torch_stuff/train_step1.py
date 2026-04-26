@@ -12,7 +12,7 @@ from model_step1 import OrderTransformer
 BASE_DIR = Path(__file__).resolve().parents[2]
 DB_PATH = BASE_DIR / "data" / "db" / "events.db"
 
-FORCE_TEST_ORDER = "45db9263-86fb-44a9-9a74-0363f24ac95c"
+
 
 SEED = 42
 BATCH_SIZE = 8
@@ -23,12 +23,17 @@ VAL_RATIO = 0.15
 TEST_RATIO = 0.15
 
 # Optional: nur echte Orders trainieren/evaluieren
-ONLY_CANONICAL = False
+ONLY_CANONICAL = True
 
 MODEL_DIR = Path(__file__).resolve().parent
-MODEL_PATH = MODEL_DIR / "transformer_duration.pt"
-BEST_MODEL_PATH = MODEL_DIR / "transformer_duration_best.pt"
 
+TRAIN_WITH_SYNTH = True
+if TRAIN_WITH_SYNTH:
+    MODEL_PATH = MODEL_DIR / "transformer_duration_with_synth.pt"
+    BEST_MODEL_PATH = MODEL_DIR / "transformer_duration_with_synth_best.pt"
+else:
+    MODEL_PATH = MODEL_DIR / "transformer_duration_without_synth.pt"
+    BEST_MODEL_PATH = MODEL_DIR / "transformer_duration_without_synth_best.pt"
 
 
 type_map = build_encoding_map("type")
@@ -53,51 +58,69 @@ def is_canonical_order(ds_obj: OrderStepsDataset, idx: int) -> bool:
 
 
 
-idx_all = []
-forced_test_idx = None
-for i, oid in enumerate(ds.order_ids):
-    if ONLY_CANONICAL and not is_canonical_order(ds, i):
-        continue
+# ---------------------------
+# Split-Logik:
+# Train darf synth enthalten
+# Val/Test nur canonical
+# ---------------------------
 
-    # diese Order merken wir uns als forced test
-    if oid == FORCE_TEST_ORDER:
-        forced_test_idx = i
-        continue  # nicht in idx_all, damit sie nie in train/val landet
+canonical_idx = []
+synthetic_idx = []
 
-    idx_all.append(i)
+for i in range(len(ds)):
+    if is_canonical_order(ds, i):
+        canonical_idx.append(i)
+    else:
+        synthetic_idx.append(i)
 
-
-if len(idx_all) < 3:
+if len(canonical_idx) < 3:
     raise ValueError(
-        f"Zu wenig Orders nach Filter/Split. idx_all={len(idx_all)} "
-        f"(ONLY_CANONICAL={ONLY_CANONICAL})"
+        f"Zu wenig kanonische Orders für Val/Test-Split. canonical_idx={len(canonical_idx)}"
     )
 
-# deterministisch shufflen
+# Nur canonical Orders für Val/Test aufteilen
 g = torch.Generator()
 g.manual_seed(SEED)
-perm = torch.randperm(len(idx_all), generator=g).tolist()
-idx_all = [idx_all[i] for i in perm]
+perm_canonical = torch.randperm(len(canonical_idx), generator=g).tolist()
+canonical_idx = [canonical_idx[i] for i in perm_canonical]
 
-n = len(idx_all)
-n_test = max(1, int(n * TEST_RATIO))
-n_val = max(1, int(n * VAL_RATIO))
-n_train = n - n_val - n_test
-if n_train < 1:
-    raise ValueError(f"Split ergibt n_train={n_train}. Reduziere VAL_RATIO/TEST_RATIO.")
+n_canonical = len(canonical_idx)
+n_test = max(1, int(n_canonical * TEST_RATIO))
+n_val = max(1, int(n_canonical * VAL_RATIO))
 
-train_idx = idx_all[:n_train]
-val_idx = idx_all[n_train:n_train + n_val]
-test_idx = idx_all[n_train + n_val:]
-test_idx = [forced_test_idx] + test_idx
+if n_canonical - n_val - n_test < 1:
+    raise ValueError(
+        f"Zu wenig kanonische Orders nach Split. "
+        f"canonical={n_canonical}, n_val={n_val}, n_test={n_test}"
+    )
+
+canonical_train_idx = canonical_idx[: n_canonical - n_val - n_test]
+val_idx = canonical_idx[n_canonical - n_val - n_test : n_canonical - n_test]
+test_idx = canonical_idx[n_canonical - n_test :]
+
+# Train je nach Modus:
+# ohne Synth  -> nur canonical
+# mit Synth   -> canonical + synthetic
+if TRAIN_WITH_SYNTH:
+    train_idx = canonical_train_idx + synthetic_idx
+else:
+    train_idx = canonical_train_idx.copy()
+
+# Train nochmal separat deterministisch mischen
+perm_train = torch.randperm(len(train_idx), generator=g).tolist()
+train_idx = [train_idx[i] for i in perm_train]
 
 train_ds = Subset(ds, train_idx)
 val_ds = Subset(ds, val_idx)
 test_ds = Subset(ds, test_idx)
 
-print("Orders total (filtered):", n)
+print("TRAIN_WITH_SYNTH:", TRAIN_WITH_SYNTH)
+print("Canonical orders:", len(canonical_idx))
+print("Synthetic/non-canonical orders:", len(synthetic_idx))
+print("Canonical train orders:", len(canonical_train_idx))
 print("Train/Val/Test:", len(train_ds), len(val_ds), len(test_ds))
-
+print("Saving best model to:", BEST_MODEL_PATH)
+print("Saving last model to:", MODEL_PATH)
 
 def _collate(batch):
     return collate_orders(batch, type_map, state_map, module_map, command_map)
